@@ -1,0 +1,24 @@
+  
+
+
+for number in range (1,10):
+    if number %3==0:
+        print("skipped multiple of 3")
+        continue
+    print("number: ",number)
+
+
+
+
+for number in range (1,10):
+    if number ==3:
+        print("skipped no: 3")
+        continue
+    print("number: ",number)
+
+
+for num in [1,0,2,0,2,0,3,6,5,4,8,5,69,65]:
+    if num %2==0:
+        print("even")
+        continue
+    print("odd:",num)
